@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <defs>
+    <g id="rod" fill="none" stroke="#a5793a" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="0" y1="-46" x2="0" y2="46" stroke-width="4.5"/>
+      <circle cx="0" cy="-48" r="3.5" fill="#a5793a" stroke="none"/>
+      <path d="M0 38 C 16 32, 16 20, 0 16 C -16 12, -16 0, 0 -4 C 16 -8, 16 -20, 0 -24 C -12 -27, -12 -36, -2 -38 C 4 -39, 8 -37, 9 -34" stroke-width="3.2"/>
+      <circle cx="9.5" cy="-34" r="2" fill="#a5793a" stroke="none"/>
+    </g>
+  </defs>
+  <g opacity="0.22">
+    <use href="#rod" transform="translate(60 70) rotate(-14)"/>
+    <use href="#rod" transform="translate(230 60) rotate(12) scale(0.7)"/>
+    <use href="#rod" transform="translate(160 190) rotate(4) scale(1.15)"/>
+    <use href="#rod" transform="translate(40 250) rotate(20) scale(0.6)"/>
+    <use href="#rod" transform="translate(275 250) rotate(-22) scale(0.85)"/>
+  </g>
+</svg>
