@@ -15,7 +15,7 @@ html{scroll-behavior:smooth}
 body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:19px;line-height:1.6;color:var(--ink);background:url(pattern.svg?v=4) repeat,repeating-linear-gradient(180deg,#6e6e6e 0px,#0d0d0d 900px,#6e6e6e 1800px);background-size:340px 340px,100% 100%;background-attachment:scroll;color:#efe8dc;color-scheme:light}
 a{color:var(--teal)}
 .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-nav.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--edge);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+nav.top{transition:opacity .15s linear;position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--edge);box-shadow:0 2px 10px rgba(0,0,0,.04)}
 nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--gray)}
 .brand small{display:block;font-size:13px;letter-spacing:.04em}
@@ -199,5 +199,9 @@ blockquote cite{color:#cbbfa8}
   <p>Institute for Advanced Medicine and Wellness, PLLC · Phone 215-792-2250 · Fax 800-595-4221 · info@iamwdoctors.com</p>
 </div></footer>
 
+<script>
+/* Header fades away as the page scrolls down, and comes back at the top. */
+(function(){var n=document.querySelector('nav.top');function f(){var o=Math.max(0,1-window.scrollY/260);n.style.opacity=o;n.style.pointerEvents=o<0.05?'none':'auto';}window.addEventListener('scroll',f,{passive:true});f();})();
+</script>
 </body>
 </html>
